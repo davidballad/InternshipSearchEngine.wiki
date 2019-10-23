@@ -1,6 +1,6 @@
 ## Rutgers Newark CS491 Senior Project
 
-This is a semester long group project set up as the senior capstone, in conjunction with an outside company. The purpose is to develop a skill and demonstrate the competency of the the group members in building and developing using this skill.
+This is a semester long group project set up as the senior capstone, in conjunction with an outside company. The purpose is to develop a skill and demonstrate the competency of the group members in building and developing using this skill.
 
 The Rutgers students involved in this project are:
 * Amy Tengelics
